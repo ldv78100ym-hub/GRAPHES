@@ -1,25 +1,12 @@
 RAPPORT DROITS D'AUTEUR v1
-Derniere execution : 2026-12-07 02:08 UTC
 Bandeau (c) 2026 Yann Merdy : usage educatif libre, commercialisation du code
 et du contenu interdite, textes de loi (CPI). Insertion automatique idempotente.
 
-Fichiers modifies cette execution : 6
-  + GRAPHES_ARITHMETIQUE.html
-  + GRAPHES_COURS.html
-  + GRAPHE_INTERACTIF.html
-  + INTERPOLATION_DE_VANDERMONDE.html
-  + LE_PATROUILLEUR_DE_L_ENTREPOT.html
-  + MATRICE_CHAINE_DE_MARKOV.html
+Fichiers modifies cette execution : 0
 
-Fichiers deja traites (marqueur present, rien a faire) : 2
+Fichiers deja traites (marqueur present, rien a faire) : 8
 
 Fichiers deja equipes d'un element droits d'auteur, completes par le
-bandeau complet (element d'origine conserve) : 6
-  ? GRAPHES_ARITHMETIQUE.html
-  ? GRAPHES_COURS.html
-  ? GRAPHE_INTERACTIF.html
-  ? INTERPOLATION_DE_VANDERMONDE.html
-  ? LE_PATROUILLEUR_DE_L_ENTREPOT.html
-  ? MATRICE_CHAINE_DE_MARKOV.html
+bandeau complet (element d'origine conserve) : 0
 
 Erreurs : 0
