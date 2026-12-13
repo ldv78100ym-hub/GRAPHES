@@ -198,9 +198,7 @@
             <button onclick="initExercise()" class="btn-refresh">
                 <span>🔄</span> Actualiser (Aléatoire)
             </button>
-            <button onclick="showCopyright()" class="btn-copyright">
-                <span>©</span> Droits d'auteur
-            </button>
+            
         </div>
     </div>
 
@@ -404,30 +402,7 @@
         `).join('');
     }
     
-    // NOUVELLE FONCTION POUR LE COPYRIGHT
-    function showCopyright() {
-        const container = document.getElementById('solution-text');
-        container.innerHTML = `
-            <h2>Mentions Légales & Droits d'auteur</h2>
-	
-            <div class="didactic-section strat">
-		
-                <span class="sec-title">Information</span>
-		<p>📜 Droits d'auteur & À propos</p>
-		<p>Auteur : Yann Merdy (yann.merdy@gmail.com) - Décembre 2025</p>
-		<p>Licence d'Utilisation Non Commerciale.</p>
-                <p>Ce simulateur pédagogique de chaînes de Markov a été conçu pour illustrer les concepts de matrices de transition, de convergence et de comportement limite.</p>
-                <p>Il permet de visualiser graphiquement et analytiquement l'évolution des systèmes probabilistes.</p>
-            </div>
-            <div class="didactic-section tools">                
-		<p>Ce code HTML/CSS/JavaScript ainsi que le contenu généré par l'application sont la propriété intellectuelle exclusive de l'auteur, Yann Merdy.</p>
-		<p><strong>Conditions :</strong></p>
-		<p>Utilisation Privée et Éducative (Autorisée) : Vous êtes autorisé.e à utiliser, copier, modifier et distribuer ce code et son contenu uniquement à des fins personnelles, éducatives et non lucratives.</p>
-		<p>Utilisation Commerciale (Interdite) : Toute utilisation, distribution, intégration ou reproduction du code ou du contenu (total ou partiel) à des fins commerciales, lucratives ou professionnelles est strictement interdite sans un accord écrit préalable et explicite de l'auteur.</p>
-		<p>Attribution : Toute reproduction ou modification doit conserver la mention de l'auteur originale (Yann Merdy) et la présente notice de droits d'auteur. Pour toute demande d'utilisation commerciale ou de licence spécifique, veuillez contacter l'auteur à l'adresse indiquée ci-dessus.</p>
-            </div>`;
-        document.getElementById('solutionModal').style.display = "block";
-    }
+    
 
     function showDetailedSolution(index) {
         const container = document.getElementById('solution-text');
