@@ -202,7 +202,7 @@
     </div>
         <button class="btn btn-dark" onclick="openGlossaryCards()">📖 Flashcards</button>
         
-        <button class="btn btn-outline" onclick="showCopyright()">© Crédits</button>
+        
         
         <button class="btn btn-danger" onclick="clearGraph()">🗑️ Reset</button>
     </div>
@@ -286,54 +286,7 @@
         openModal(html);
     }
     
-    // NOUVELLE FONCTION POUR AFFICHER LES DROITS D'AUTEUR
-    function showCopyright() {
-        const content = `
-            <div style="text-align:center; padding:10px;">
-                <h2 style="color:var(--primary); margin-bottom:10px;">📜 Droits d'auteur & À propos</h2>
-                <p style="font-size:1.2rem; font-weight:bold; color:#1e293b;">Analyseur de Graphes Expert - v2.2</p>
-                <div style="margin:20px auto; width:60px; height:3px; background:#e2e8f0; border-radius:3px;"></div>
-                
-                <p style="color:#475569; max-width:600px; margin:auto; line-height:1.6;">
-                    Ce logiciel interactif est conçu pour l'enseignement et l'apprentissage de la <strong>Théorie des Graphes</strong>.
-                    Il permet la simulation visuelle d'algorithmes complexes tels que Dijkstra, Welsh-Powell et la détection de cycles Eulériens.
-<br>
-		    <strong>Auteur : Yann Merdy</strong> (yann.merdy@gmail.com) - Décembre 2025<br>
-
-Licence d'Utilisation Non Commerciale.<br>
-Ce code HTML/CSS/JavaScript ainsi que le contenu généré par l'application sont la propriété intellectuelle exclusive de l'auteur, Yann Merdy.<br>
-
-<strong>Conditions :</strong><br>
-Utilisation Privée et Éducative (Autorisée) : Vous êtes autorisé.e à utiliser, copier, modifier et distribuer ce code et son contenu uniquement à des fins personnelles, éducatives et non lucratives.<br>
-Utilisation Commerciale (Interdite) : Toute utilisation, distribution, intégration ou reproduction du code ou du contenu (total ou partiel) à des fins commerciales, lucratives ou professionnelles est strictement interdite sans un accord écrit préalable et explicite de l'auteur.<br>
-Attribution : Toute reproduction ou modification doit conserver la mention de l'auteur originale (Yann Merdy) et la présente notice de droits d'auteur.
-Pour toute demande d'utilisation commerciale ou de licence spécifique, veuillez contacter l'auteur à l'adresse indiquée ci-dessus.
-                </p>
-
-                <div style="display:flex; justify-content:center; gap:15px; margin:25px 0;">
-                    <div style="background:#f8fafc; padding:15px; border-radius:8px; border:1px solid #e2e8f0; flex:1; max-width:250px;">
-                        <strong style="display:block; margin-bottom:5px; color:var(--secondary);">🛠️ Technologies</strong>
-                        <ul style="padding-left:0; list-style:none; font-size:0.9rem; color:#64748b; margin:0;">
-                            <li>HTML5 Canvas</li>
-                            <li>Vanilla JavaScript</li>
-                            <li>MathJax (Rendu LaTeX)</li>
-                        </ul>
-                    </div>
-                     <div style="background:#f8fafc; padding:15px; border-radius:8px; border:1px solid #e2e8f0; flex:1; max-width:250px;">
-                        <strong style="display:block; margin-bottom:5px; color:var(--secondary);">⚖️ Licence</strong>
-                        <p style="font-size:0.9rem; color:#64748b; margin:0;">
-                            Usage libre à des fins pédagogiques.<br>
-                            Tous droits réservés.
-                        </p>
-                    </div>
-                </div>
-                
-                <p style="font-size:0.85rem; color:#94a3b8; margin-top:20px;">© 2025 - Outil de Simulation Mathématique</p>
-                <button class="btn btn-primary" style="margin:20px auto 0;" onclick="closeModal()">Fermer</button>
-            </div>
-        `;
-        openModal(content);
-    }
+    
 
     // --- GESTION DES CLICS & SAISIE DE POIDS ---
     canvas.addEventListener('mousedown', (e) => {
